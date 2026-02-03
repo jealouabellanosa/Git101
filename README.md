@@ -1,2 +1,2 @@
 # Git101
-Basic GitHub demot
+Hello word 
